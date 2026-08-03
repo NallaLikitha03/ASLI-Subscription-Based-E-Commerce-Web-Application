@@ -1,0 +1,1205 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>My Store</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+    <!-- LOGIN PAGE -->
+
+
+<div id="login" class="login-page">
+
+
+<div class="login-box">
+
+
+<h1>Login</h1>
+
+
+
+<label>Username</label>
+
+<input 
+type="text"
+placeholder="Enter Username"
+class="login-input">
+
+
+
+<label>Password</label>
+
+<input 
+type="password"
+placeholder="Enter Password"
+class="login-input">
+
+
+
+<button class="login-btn" onclick="loginUser()">
+
+Login
+
+</button>
+
+
+
+
+<p>
+
+Don't have an account?
+
+<a href="#">
+
+Signup
+
+</a>
+
+</p>
+
+
+
+
+<div class="or">
+
+OR
+
+</div>
+
+
+
+
+<button class="google-btn" onclick="googleLogin()">
+
+
+<img src="./google.jpeg">
+
+
+Continue with Google
+
+
+</button>
+
+
+
+</div>
+
+
+</div>
+<!-- MEMBERSHIP INTRO -->
+
+<div id="membershipIntro">
+
+    <div class="intro-card">
+
+        <div class="premium-icon">
+            ⭐
+        </div>
+
+        <h1>Welcome to ASLI+</h1>
+
+        <h3>Premium Shopping Experience</h3>
+
+        <p class="intro-text">
+
+            Unlock premium benefits and enjoy a smarter shopping experience.
+
+        </p>
+
+        <div class="benefits">
+
+            <p>🚚 Free Delivery</p>
+
+            <p>💰 Up to 20% OFF</p>
+
+            <p>🎁 Exclusive Member Deals</p>
+
+            <p>⚡ Early Access to Sales</p>
+
+            <p>🏆 Reward Rewards</p>
+
+        </div>
+
+        <p class="redirect-text">
+
+            Redirecting to Home...
+
+        </p>
+
+        <div class="loading-bar">
+
+            <div class="loading-fill"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- HOME PAGE -->
+ <!-- ================= SUBSCRIPTION POPUP ================= -->
+
+<div id="subscriptionPopup" class="popup-overlay">
+
+    <div class="popup-box">
+
+        <span class="close-popup" onclick="closePopup()"></span>
+
+        <h1>🎉 Welcome to ASLI</h1>
+
+        <h2>Introducing ASLI+ Membership</h2>
+
+        <p>
+            Enjoy exclusive benefits with our premium subscription.
+        </p>
+
+        <div class="popup-benefits">
+
+            <p>✅ Free Delivery</p>
+
+            <p>✅ Up to 20% OFF on Products</p>
+
+            <p>✅ Early Access to New Collections</p>
+
+            <p>✅ Exclusive Member Deals</p>
+
+            <p>✅ Reward Points on Every Purchase</p>
+
+        </div>
+
+        <button class="subscribe-btn"
+        onclick="showPage('subscription');closePopup();">
+
+            Subscribe Now
+
+        </button>
+
+        <button class="later-btn"
+        onclick="closePopup()">
+
+            Maybe Later
+
+        </button>
+
+    </div>
+
+</div>
+
+<div id="home" class="page">
+
+
+<div class="welcome">
+
+
+<img class="float-img img1" src="./spects.webp">
+
+<img class="float-img img2" src="./clothing.jpeg">
+
+
+<div class="welcome-text">
+
+<h1>ASLI</h1>
+
+<p>Find Your Favourite Products...</p>
+
+</div>
+
+
+<img class="float-img img3" src="./choco.jpg">
+
+<img class="float-img img4" src="./fruits.jpg">
+
+
+</div>
+<!-- SALE BANNER -->
+
+
+<div class="sale-banner">
+
+
+<div class="sale-text">
+
+
+<h1>☀️ Summer Sale</h1>
+
+
+<h2>Up to 50% OFF</h2>
+
+
+<p>Grab your favourite products at amazing prices</p>
+
+
+<button>
+Shop Now
+</button>
+
+
+</div>
+
+
+
+<img src="./summer.webp">
+
+
+</div>
+
+
+
+<!-- Fashion -->
+
+<div class="category-section">
+
+
+<div class="heading">
+
+<h2>Fashion</h2>
+
+<button onclick="showPage('fashion')">
+View All >
+</button>
+
+</div>
+
+
+<div class="product-row">
+
+
+<div class="product">
+<img src="./tshirt.jpeg">
+<h3>T-Shirt</h3>
+<p>₹599</p>
+<button onclick="addCart('T-Shirt')">Add Cart</button>
+</div>
+
+
+<div class="product">
+<img src="./jeans.jpeg">
+<h3>Jeans</h3>
+<p>₹999</p>
+
+<button onclick="addCart('Jeans')">Add Cart</button>
+</div>
+
+
+<div class="product">
+<div class="offer">
+    15% OFF
+</div>
+<img src="./shoes.webp">
+<h3>Shoes</h3>
+<p>₹1999</p>
+<button onclick="addCart('Shoes')">Add Cart</button>
+</div>
+
+
+</div>
+
+</div>
+
+
+
+
+
+<!-- Food -->
+
+
+<div class="category-section">
+
+
+<div class="heading">
+
+<h2>Food</h2>
+
+<button onclick="showPage('food')">
+View All >
+</button>
+
+</div>
+
+
+
+<div class="product-row">
+
+
+<div class="product">
+<div class="offer">
+    25% OFF
+</div>
+<img src="./burger.jpg">
+<h3>Burger</h3>
+<p>₹150</p>
+<button onclick="addCart('Burger')">Add Cart</button>
+</div>
+
+
+<div class="product">
+<img src="./pizza.jpeg">
+<h3>Pizza</h3>
+<p>₹300</p>
+<button onclick="addCart('Pizza')">Add Cart</button>
+</div>
+
+
+<div class="product">
+<img src="./cake.jpg">
+<h3>Cake</h3>
+<p>₹500</p>
+<button onclick="addCart('Cake')">Add Cart</button>
+</div>
+
+
+</div>
+
+</div>
+
+
+
+
+
+
+<!-- Makeup -->
+
+
+<div class="category-section">
+
+
+<div class="heading">
+
+<h2>Makeup</h2>
+
+<button onclick="showPage('makeup')">
+View All >
+</button>
+
+
+</div>
+
+
+<div class="product-row">
+
+
+<div class="product">
+<img src="./lipstick.jpeg">
+<h3>Lipstick</h3>
+<p>₹499</p>
+<button onclick="addCart('Lipstick')">Add Cart</button>
+</div>
+
+
+
+<div class="product">
+<img src="./foundation.jpg">
+<h3>Foundation</h3>
+<p>₹799</p>
+<button onclick="addCart('Foundation')">Add Cart</button>
+</div>
+
+
+
+<div class="product">
+<div class="offer">
+    5% OFF
+</div>
+<img src="./perfume.jpeg">
+<h3>Perfume</h3>
+<p>₹999</p>
+<button onclick="addCart('Perfume')">Add Cart</button>
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- FASHION PAGE -->
+
+
+<div id="fashion" class="page">
+
+
+<div class="heading">
+
+<h1>Fashion Products</h1>
+
+<button onclick="showPage('home')">
+Back
+</button>
+
+
+</div>
+
+
+
+<div class="all-products">
+
+
+<div class="product">
+<img src="./tshirt.jpeg">
+
+<h3>T-Shirt</h3>
+<p>₹599</p>
+<button onclick="addCart('T-Shirt')">Add Cart</button>
+</div>
+
+
+<div class="product">
+<img src="./jeans.jpeg">
+<h3>Jeans</h3>
+<p>₹999</p>
+<button onclick="addCart('Jeans')">Add Cart</button>
+
+</div>
+
+
+<div class="product">
+<img src="./shoes.webp">
+<h3>Shoes</h3>
+<p>₹1999</p>
+<button onclick="addCart('Shoes')">Add Cart</button>
+</div>
+
+
+<div class="product">
+<img src="./jacket.webp">
+<h3>Jacket</h3>
+<p>₹2499</p>
+<button onclick="addCart('Jacket')">Add Cart</button>
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- FOOD PAGE -->
+
+
+<div id="food" class="page">
+
+
+<div class="heading">
+
+<h1>Food Products</h1>
+
+<button onclick="showPage('home')">
+Back
+</button>
+
+
+</div>
+
+
+
+<div class="all-products">
+
+
+<div class="product">
+<img src="./burger.jpg">
+<h3>Burger</h3>
+<p>₹150</p>
+<button onclick="addCart('Burger')">Add Cart</button>
+</div>
+
+
+
+<div class="product">
+<img src="./pizza.jpeg">
+<h3>Pizza</h3>
+<p>₹300</p>
+<button onclick="addCart('Pizza')">Add Cart</button>
+</div>
+
+
+
+<div class="product">
+<img src="./cake.jpg">
+<h3>Cake</h3>
+<p>₹500</p>
+<button onclick="addCart('Cake')">Add Cart</button>
+</div>
+
+
+<div class="product">
+<img src="./icecreame.jpg">
+<h3>Ice Cream</h3>
+<p>₹120</p>
+<button onclick="addCart('Ice Cream')">Add Cart</button>
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- MAKEUP PAGE -->
+
+
+<div id="makeup" class="page">
+
+
+<div class="heading">
+
+<h1>Makeup Products</h1>
+
+<button onclick="showPage('home')">
+Back
+</button>
+
+
+</div>
+
+
+
+<div class="all-products">
+
+
+<div class="product">
+<img src="./lipstick.jpeg">
+<h3>Lipstick</h3>
+<p>₹499</p>
+<button onclick="addCart('Lipstick')">Add Cart</button>
+</div>
+
+
+<div class="product">
+<img src="./foundation.jpg">
+<h3>Foundation</h3>
+<p>₹799</p>
+<button onclick="addCart('Foundation')">Add Cart</button>
+</div>
+
+
+<div class="product">
+<img src="./perfume.jpeg">
+<h3>Perfume</h3>
+<p>₹999</p>
+<button onclick="addCart('Perfume')">Add Cart</button>
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- SEARCH -->
+
+<!-- ================= ASLI+ PAGE ================= -->
+
+<div id="subscription" class="page">
+
+<h1 style="text-align:center;color:#764ba2;">
+⭐ ASLI+ Membership
+</h1>
+
+<div class="plan-container">
+
+<div class="plan-card">
+
+<h2>Basic</h2>
+
+<h3>₹299 / Month</h3>
+
+<p>✔ 5% Discount</p>
+
+<p>✔ Early Sale Access</p>
+
+<p>✔ Reward Points</p>
+
+<button onclick="subscribePlan('Basic',299)">
+Choose Plan
+</button>
+
+</div>
+
+<div class="plan-card">
+
+<h2>Standard</h2>
+
+<h3>₹599 / Month</h3>
+
+<p>✔ 10% Discount</p>
+
+<p>✔ Free Delivery</p>
+
+<p>✔ Priority Support</p>
+
+<button onclick="subscribePlan('Standard',599)">
+Choose Plan
+</button>
+
+</div>
+
+<div class="plan-card">
+
+<h2>Premium</h2>
+
+<h3>₹999 / Month</h3>
+
+<p>✔ 20% Discount</p>
+
+<p>✔ Free Delivery</p>
+
+<p>✔ Exclusive Deals</p>
+
+<p>✔ Early Product Access</p>
+
+<button onclick="subscribePlan('Premium',999)">
+Choose Plan
+</button>
+
+</div>
+
+</div>
+
+</div>
+<div id="search" class="page">
+
+<h1>Search Products</h1>
+
+<input 
+type="text" 
+id="searchBox" 
+placeholder="Search here"
+onkeyup="searchProduct()">
+
+
+<div id="searchResult"></div>
+
+</div>
+
+
+
+
+
+
+
+<!-- CART -->
+
+
+<div id="cart" class="page">
+
+
+<h1>Your Cart</h1>
+
+
+<div id="cart-items"></div>
+
+
+
+<button class="buy-btn" onclick="buyNow()">
+
+Buy Now
+
+</button>
+
+
+</div>
+<div id="payment" class="page">
+
+
+<h1>Payment</h1>
+
+
+
+<div class="bill-box">
+
+
+<h2>Order Summary</h2>
+
+
+<div id="bill-details"></div>
+
+
+<p>Delivery Fee : ₹50</p>
+
+
+<h2 id="total-price"></h2>
+
+
+</div>
+
+
+
+
+
+<div class="delivery-box">
+
+
+<h2>Delivery Details</h2>
+
+
+<p>
+
+Arriving Date:
+
+<span id="arrival-date"></span>
+
+</p>
+
+
+
+<textarea placeholder="Enter Delivery Address"></textarea>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="payment-box">
+
+
+<h2>Payment Methods</h2>
+
+
+<label>
+
+<input type="radio" name="pay">
+
+UPI
+
+</label>
+
+
+<br>
+
+
+<label>
+
+<input type="radio" name="pay">
+
+Net Banking
+
+</label>
+
+
+<br>
+
+
+<label>
+
+<input type="radio" name="pay">
+
+Cash On Delivery
+
+</label>
+
+
+<br>
+
+
+<label>
+
+<input type="radio" name="pay">
+
+Debit / Credit Card
+
+</label>
+
+
+<br>
+
+
+<label>
+
+<input type="radio" name="pay">
+
+Other
+
+</label>
+
+
+
+</div>
+
+
+
+
+<button class="pay-btn">
+
+Proceed Payment
+
+</button>
+
+
+
+</div>
+<!-- ================= MY PLAN ================= -->
+
+<div id="myplan" class="page">
+
+<h1 style="text-align:center;color:#764ba2;">
+My Subscription
+</h1>
+
+<div class="myplan-box">
+
+<h2 id="planName">
+
+No Active Plan
+
+</h2>
+
+<p id="planStatus">
+
+Subscribe to enjoy premium benefits.
+
+</p>
+
+<div id="planBenefits">
+
+<p>✔ Free Shipping</p>
+
+<p>✔ Premium Discounts</p>
+
+<p>✔ Exclusive Deals</p>
+
+</div>
+
+<button onclick="showPage('subscription')">
+
+Subscribe Now
+
+</button>
+
+</div>
+
+</div>
+
+
+
+
+
+
+
+<!-- PROFILE -->
+
+
+<!-- PROFILE -->
+
+<div id="profile" class="page">
+
+
+<div class="profile-header">
+
+
+<h1>My Profile</h1>
+
+
+<div class="profile-card">
+
+
+<div class="profile-icon">
+
+👤
+
+</div>
+
+
+<div>
+
+
+<h2>Likitha</h2>
+
+<p>example@gmail.com</p>
+
+<p>📱 +91 9876543210</p>
+
+
+</div>
+
+
+<button class="edit-btn">
+
+Edit
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="profile-menu">
+
+
+
+<div class="profile-item">
+
+<span>📦</span>
+
+Your Orders
+
+<b>></b>
+
+</div>
+
+
+
+
+<div class="profile-item">
+
+<span>📍</span>
+
+Saved Addresses
+
+<b>></b>
+
+</div>
+
+
+
+
+
+<div class="profile-item">
+
+<span>❤️</span>
+
+Wishlist
+
+<b>></b>
+
+</div>
+
+
+
+
+
+
+<div class="profile-item">
+
+<span>💳</span>
+
+Payments
+
+<b>></b>
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="profile-menu">
+
+
+<h2>Account Settings</h2>
+
+
+
+<div class="profile-item">
+
+<span>✏️</span>
+
+Edit Profile
+
+<b>></b>
+
+</div>
+
+
+
+
+
+<div class="profile-item">
+
+<span>🔐</span>
+
+Security
+
+<b>></b>
+
+</div>
+
+
+
+
+
+<div class="profile-item">
+
+<span>🔑</span>
+
+Change Password
+
+<b>></b>
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="profile-menu">
+
+
+
+<div class="profile-item">
+
+<span>❓</span>
+
+Help & Support
+
+<b>></b>
+
+</div>
+
+
+
+
+<div class="profile-item">
+
+<span>🚪</span>
+
+Logout
+
+<b>></b>
+
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- NAV BAR -->
+
+
+<div class="bottom-nav">
+
+<div onclick="showPage('home')">
+
+🏠
+
+<p>Home</p>
+
+</div>
+
+<div onclick="showPage('search')">
+
+🔍
+
+<p>Search</p>
+
+</div>
+
+<div onclick="showPage('cart')">
+
+🛒
+
+<p>Cart</p>
+
+</div>
+
+<div onclick="showPage('subscription')">
+
+⭐
+
+<p>ASLI+</p>
+
+</div>
+
+<div onclick="showPage('myplan')">
+
+📋
+
+<p>My Plan</p>
+
+</div>
+
+<div onclick="showPage('profile')">
+
+👤
+
+<p>Profile</p>
+
+</div>
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
